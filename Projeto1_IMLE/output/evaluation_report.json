@@ -1,0 +1,9 @@
+{
+    "metricas_harness": {
+        "consistencia_percentual": 100.0,
+        "cobertura_percentual": 75.1,
+        "completude_percentual": 33.72,
+        "ausencia_alucinacao_verificada": true
+    },
+    "status": "Aprovado"
+}

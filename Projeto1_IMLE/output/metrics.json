@@ -1,0 +1,274 @@
+{
+    "trafego_diario": {
+        "2025-03-10": 518,
+        "2025-03-11": 475,
+        "2025-03-12": 558,
+        "2025-03-13": 570,
+        "2025-03-14": 557,
+        "2025-03-15": 644,
+        "2025-03-16": 598
+    },
+    "total_visitantes_semana": 3920,
+    "distribuicao_horaria": {
+        "9": 237,
+        "10": 399,
+        "11": 545,
+        "12": 636,
+        "13": 661,
+        "14": 528,
+        "15": 463,
+        "16": 504,
+        "17": 658,
+        "18": 630,
+        "19": 580,
+        "20": 404,
+        "21": 130
+    },
+    "tempo_medio_loja_minutos": 38.3,
+    "metricas_por_zona": {
+        "Z_C1": {
+            "visitantes_unicos": 3457,
+            "dwell_time_medio_s": 23.9,
+            "taxa_paragem": 1.0
+        },
+        "Z_C2": {
+            "visitantes_unicos": 3431,
+            "dwell_time_medio_s": 23.9,
+            "taxa_paragem": 1.0
+        },
+        "Z_C3": {
+            "visitantes_unicos": 3053,
+            "dwell_time_medio_s": 23.9,
+            "taxa_paragem": 1.0
+        },
+        "Z_CK": {
+            "visitantes_unicos": 2540,
+            "dwell_time_medio_s": 193.4,
+            "taxa_paragem": 1.0
+        },
+        "Z_E1": {
+            "visitantes_unicos": 2750,
+            "dwell_time_medio_s": 13.8,
+            "taxa_paragem": 1.0
+        },
+        "Z_E2": {
+            "visitantes_unicos": 2695,
+            "dwell_time_medio_s": 13.7,
+            "taxa_paragem": 1.0
+        },
+        "Z_N1": {
+            "visitantes_unicos": 1275,
+            "dwell_time_medio_s": 193.3,
+            "taxa_paragem": 1.0
+        },
+        "Z_N10": {
+            "visitantes_unicos": 1633,
+            "dwell_time_medio_s": 198.0,
+            "taxa_paragem": 1.0
+        },
+        "Z_N2": {
+            "visitantes_unicos": 1246,
+            "dwell_time_medio_s": 195.6,
+            "taxa_paragem": 1.0
+        },
+        "Z_N3": {
+            "visitantes_unicos": 1322,
+            "dwell_time_medio_s": 195.0,
+            "taxa_paragem": 1.0
+        },
+        "Z_N4": {
+            "visitantes_unicos": 1144,
+            "dwell_time_medio_s": 194.9,
+            "taxa_paragem": 1.0
+        },
+        "Z_N5": {
+            "visitantes_unicos": 1642,
+            "dwell_time_medio_s": 197.2,
+            "taxa_paragem": 1.0
+        },
+        "Z_N6": {
+            "visitantes_unicos": 1404,
+            "dwell_time_medio_s": 195.7,
+            "taxa_paragem": 1.0
+        },
+        "Z_N7": {
+            "visitantes_unicos": 1231,
+            "dwell_time_medio_s": 195.9,
+            "taxa_paragem": 1.0
+        },
+        "Z_N8": {
+            "visitantes_unicos": 1507,
+            "dwell_time_medio_s": 193.3,
+            "taxa_paragem": 1.0
+        },
+        "Z_N9": {
+            "visitantes_unicos": 1470,
+            "dwell_time_medio_s": 199.5,
+            "taxa_paragem": 1.0
+        },
+        "Z_S1": {
+            "visitantes_unicos": 875,
+            "dwell_time_medio_s": 195.3,
+            "taxa_paragem": 1.0
+        },
+        "Z_S2": {
+            "visitantes_unicos": 528,
+            "dwell_time_medio_s": 201.0,
+            "taxa_paragem": 1.0
+        },
+        "Z_S3": {
+            "visitantes_unicos": 1103,
+            "dwell_time_medio_s": 197.1,
+            "taxa_paragem": 1.0
+        },
+        "Z_S4": {
+            "visitantes_unicos": 890,
+            "dwell_time_medio_s": 198.8,
+            "taxa_paragem": 1.0
+        },
+        "Z_S5": {
+            "visitantes_unicos": 1171,
+            "dwell_time_medio_s": 108.9,
+            "taxa_paragem": 1.0
+        },
+        "Z_S6": {
+            "visitantes_unicos": 731,
+            "dwell_time_medio_s": 196.6,
+            "taxa_paragem": 1.0
+        },
+        "Z_S7": {
+            "visitantes_unicos": 645,
+            "dwell_time_medio_s": 193.3,
+            "taxa_paragem": 1.0
+        }
+    },
+    "top_sequencias": [
+        "Z_C2 -> Z_C1 (5416x)",
+        "Z_C2 -> Z_C3 (4983x)",
+        "Z_C1 -> Z_C2 (3599x)",
+        "Z_C2 -> Z_C2 (2444x)",
+        "Z_E2 -> Z_C1 (1784x)",
+        "Z_C1 -> Z_CK (1783x)",
+        "Z_E1 -> Z_C1 (1723x)",
+        "Z_C1 -> Z_C1 (1612x)",
+        "Z_CK -> Z_E1 (1304x)",
+        "Z_CK -> Z_E2 (1236x)"
+    ],
+    "funil": {
+        "entraram_loja": 3552,
+        "chegaram_caixa": 3865,
+        "taxa_conversao_caixa": 1.09
+    },
+    "perfil_abandonos": {
+        "genero": {
+            "F": 23,
+            "M": 19
+        },
+        "idade": {
+            "adult": 15,
+            "senior": 8,
+            "middle_aged": 7,
+            "young_adult": 5,
+            "child": 5,
+            "teenager": 2
+        }
+    },
+    "anomalias_detetadas": [
+        {
+            "hora": 10,
+            "zona": "Z_C1",
+            "visitantes_domingo": 58,
+            "media_semanal": 45.8,
+            "desvio_padrao": 5.6,
+            "tipo": "Excesso"
+        },
+        {
+            "hora": 10,
+            "zona": "Z_E2",
+            "visitantes_domingo": 40,
+            "media_semanal": 29.3,
+            "desvio_padrao": 5.2,
+            "tipo": "Excesso"
+        },
+        {
+            "hora": 13,
+            "zona": "Z_N6",
+            "visitantes_domingo": 33,
+            "media_semanal": 22.0,
+            "desvio_padrao": 3.7,
+            "tipo": "Excesso"
+        },
+        {
+            "hora": 14,
+            "zona": "Z_N1",
+            "visitantes_domingo": 30,
+            "media_semanal": 16.2,
+            "desvio_padrao": 5.5,
+            "tipo": "Excesso"
+        },
+        {
+            "hora": 14,
+            "zona": "Z_N2",
+            "visitantes_domingo": 29,
+            "media_semanal": 17.2,
+            "desvio_padrao": 4.5,
+            "tipo": "Excesso"
+        },
+        {
+            "hora": 14,
+            "zona": "Z_N6",
+            "visitantes_domingo": 31,
+            "media_semanal": 18.0,
+            "desvio_padrao": 5.0,
+            "tipo": "Excesso"
+        },
+        {
+            "hora": 14,
+            "zona": "Z_S1",
+            "visitantes_domingo": 26,
+            "media_semanal": 10.2,
+            "desvio_padrao": 4.4,
+            "tipo": "Excesso"
+        },
+        {
+            "hora": 14,
+            "zona": "Z_S5",
+            "visitantes_domingo": 25,
+            "media_semanal": 14.8,
+            "desvio_padrao": 4.8,
+            "tipo": "Excesso"
+        },
+        {
+            "hora": 15,
+            "zona": "Z_N6",
+            "visitantes_domingo": 25,
+            "media_semanal": 14.5,
+            "desvio_padrao": 4.9,
+            "tipo": "Excesso"
+        },
+        {
+            "hora": 19,
+            "zona": "Z_N5",
+            "visitantes_domingo": 39,
+            "media_semanal": 28.0,
+            "desvio_padrao": 5.3,
+            "tipo": "Excesso"
+        },
+        {
+            "hora": 21,
+            "zona": "Z_C1",
+            "visitantes_domingo": 23,
+            "media_semanal": 10.8,
+            "desvio_padrao": 3.6,
+            "tipo": "Excesso"
+        },
+        {
+            "hora": 21,
+            "zona": "Z_C2",
+            "visitantes_domingo": 23,
+            "media_semanal": 10.8,
+            "desvio_padrao": 4.4,
+            "tipo": "Excesso"
+        }
+    ]
+}

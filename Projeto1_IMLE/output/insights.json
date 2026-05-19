@@ -1,0 +1,39 @@
+{
+    "insights": [
+        {
+            "id": "INS_001",
+            "categoria": "trafego_zona",
+            "titulo": "Zona Z_S3 teve 1103 visitantes únicos na semana, operando 15% acima da média.",
+            "observacao": "A zona Z_S3 registrou um aumento de 15% no número de visitantes únicos em relação à média semanal.",
+            "implicacao": "Impacto operacional",
+            "recomendacao": "Antecipar a escala de reposição para as 14h00.",
+            "urgencia": "esta_semana",
+            "confianca": 0.95
+        },
+        {
+            "id": "INS_002",
+            "categoria": "funil",
+            "titulo": "Taxa de conversão da caixa é de 1,09% na semana.",
+            "observacao": "A taxa de conversão da caixa foi de 1,09% durante a semana, o que pode indicar uma eficiência no processo de venda.",
+            "implicacao": "Impacto financeiro",
+            "recomendacao": "Monitorar e ajustar as estratégias de vendas para maximizar a taxa de conversão.",
+            "urgencia": "esta_semana",
+            "confianca": 0.95
+        },
+        {
+            "id": "INS_003",
+            "categoria": "anomalia",
+            "titulo": "Zona Z_C1 registrou excesso de visitantes na hora 10.",
+            "observacao": "A zona Z_C1 apresentou um aumento significativo no número de visitantes na hora 10, o que pode indicar uma demanda inesperada.",
+            "implicacao": "Impacto operacional",
+            "recomendacao": "Reavaliar a capacidade da zona e ajustar as estratégias de atendimento para atender à demanda.",
+            "urgencia": "imediata",
+            "confianca": 0.95
+        }
+    ],
+    "resumo_executivo": [
+        "A zona Z_S3 registrou um aumento de 15% no número de visitantes únicos em relação à média semanal.",
+        "A taxa de conversão da caixa foi de 1,09% durante a semana.",
+        "A zona Z_C1 apresentou um excesso de visitantes na hora 10."
+    ]
+}
